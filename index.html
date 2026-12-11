@@ -1,0 +1,225 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1, viewport-fit=cover">
+<title>Mannam Karthik – ML Engineer</title>
+<meta name="claude:search" content="Personal portfolio of Mannam Karthik, a final-year B.Tech CSE (AI &amp; ML) student seeking ML/AI engineer roles from 2027. Shows his FlyRank machine learning internship, an LLM job application agent project, skills, education and contact links. Clean single-page résumé site with a results comparison in the hero.">
+<meta name="description" content="Mannam Karthik – final-year CSE (AI &amp; ML) student building ranking models and LLM agents. Open to ML/AI engineer roles from 2027.">
+<link rel="icon" href="data:image/svg+xml,<svg xmlns=%22http://www.w3.org/2000/svg%22 viewBox=%220 0 100 100%22><text y=%22.9em%22 font-size=%2290%22>🧠</text></svg>">
+<link rel="preconnect" href="https://fonts.googleapis.com">
+<link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+<link href="https://fonts.googleapis.com/css2?family=Bricolage+Grotesque:opsz,wght@12..96,500;12..96,700&family=Instrument+Sans:wght@400;500;600&display=swap" rel="stylesheet">
+<style>
+:root{
+  --bg:#EEF1F6; --surface:#FFFFFF; --ink:#14213D; --muted:#55627D; --line:#D5DBE7;
+  --accent:#2F4BFF; --accent-ink:#FFFFFF; --base-bar:#9AA6BF;
+  --head:"Bricolage Grotesque","Trebuchet MS",sans-serif;
+  --body:"Instrument Sans",system-ui,-apple-system,"Segoe UI",sans-serif;
+  box-sizing:border-box;
+  padding-top:env(safe-area-inset-top,0px); padding-bottom:env(safe-area-inset-bottom,0px);
+}
+@media (prefers-color-scheme:dark){
+  :root:not([data-theme="light"]){
+    color-scheme:dark;
+    --bg:#0E1424; --surface:#161E33; --ink:#E8ECF8; --muted:#9AA6C4; --line:#2A3555;
+    --accent:#7C93FF; --accent-ink:#0E1424; --base-bar:#46526F;
+  }
+}
+:root[data-theme="dark"]{
+  color-scheme:dark;
+  --bg:#0E1424; --surface:#161E33; --ink:#E8ECF8; --muted:#9AA6C4; --line:#2A3555;
+  --accent:#7C93FF; --accent-ink:#0E1424; --base-bar:#46526F;
+}
+html{scroll-padding-top:env(safe-area-inset-top,0px);scroll-behavior:smooth}
+*{box-sizing:border-box}
+body{margin:0;background:var(--bg);color:var(--ink);font:17px/1.6 var(--body);-webkit-font-smoothing:antialiased}
+a{color:var(--accent)}
+a:focus-visible,button:focus-visible{outline:3px solid var(--accent);outline-offset:3px;border-radius:4px}
+.wrap{max-width:900px;margin:0 auto;padding:0 22px}
+nav{display:flex;gap:22px;flex-wrap:wrap;padding:22px 0;font-weight:500;font-size:15px}
+nav a{color:var(--muted);text-decoration:none}
+nav a:hover{color:var(--ink)}
+h1,h2,h3{font-family:var(--head);line-height:1.1;margin:0}
+h1{font-size:clamp(2.6rem,8vw,4.8rem);font-weight:700;letter-spacing:-.025em}
+h2{font-size:1.9rem;font-weight:700;letter-spacing:-.015em;margin-bottom:26px}
+h3{font-size:1.25rem;font-weight:500}
+.hero{padding:44px 0 60px}
+.lede{max-width:34em;font-size:1.2rem;color:var(--muted);margin:20px 0 28px}
+.btns{display:flex;gap:12px;flex-wrap:wrap}
+.btn{display:inline-block;padding:11px 20px;border-radius:999px;font-weight:600;text-decoration:none;border:1.5px solid var(--ink);color:var(--ink);font-size:15px}
+.btn.primary{background:var(--accent);border-color:var(--accent);color:var(--accent-ink)}
+.btn:hover{transform:translateY(-1px)}
+.result{margin-top:48px;background:var(--surface);border:1px solid var(--line);border-radius:14px;padding:26px}
+.result p.cap{margin:0 0 18px;color:var(--muted);font-size:15px}
+.row{display:grid;grid-template-columns:150px 1fr 48px;gap:14px;align-items:center;margin:12px 0;font-size:15px}
+.track{height:18px;background:var(--bg);border-radius:9px;overflow:hidden}
+.bar{height:100%;border-radius:9px;width:0;transition:width 1.2s cubic-bezier(.2,.8,.2,1)}
+.bar.base{background:var(--base-bar)}.bar.rf{background:var(--accent)}
+.row b{font-family:var(--head);font-size:1.15rem;text-align:right}
+section{padding:46px 0;border-top:1px solid var(--line)}
+.job{display:grid;grid-template-columns:150px 1fr;gap:10px 28px}
+.when{color:var(--muted);font-size:15px;padding-top:4px}
+.job p.org{margin:4px 0 12px;color:var(--muted)}
+ul{padding-left:1.1em;margin:0}li{margin:0 0 10px}
+.tags{display:flex;flex-wrap:wrap;gap:8px;margin:0 0 14px}
+.tags span{font-size:14px;padding:3px 11px;border:1px solid var(--line);border-radius:999px;background:var(--surface);color:var(--muted)}
+.skills{display:grid;grid-template-columns:150px 1fr;gap:12px 28px}
+.skills dt{font-weight:600}.skills dd{margin:0;color:var(--muted)}
+.edu{display:grid;grid-template-columns:150px 1fr;gap:6px 28px;margin-bottom:18px}
+.edu p{margin:0}
+.big{font-size:1.6rem;font-family:var(--head);word-break:break-word}
+footer{padding:40px 0 60px;color:var(--muted);font-size:14px;border-top:1px solid var(--line)}
+#theme{position:fixed;right:16px;top:calc(14px + env(safe-area-inset-top,0px));background:var(--surface);color:var(--ink);border:1px solid var(--line);border-radius:999px;padding:7px 13px;font:500 13px var(--body);cursor:pointer}
+@media (max-width:640px){
+  body{font-size:16px}
+  .job,.skills,.edu{grid-template-columns:1fr;gap:4px}
+  .row{grid-template-columns:1fr 44px}.row span.l{grid-column:1/-1}
+  #theme{display:none}
+}
+@media (prefers-reduced-motion:reduce){.bar{transition:none}html{scroll-behavior:auto}}
+:root{--g-bg:rgba(255,255,255,.5);--g-bd:rgba(255,255,255,.75);--g-sh:0 12px 40px rgba(47,75,255,.14);--b1:#6C86FF;--b2:#FF8AD8;--b3:#5EE6D0;--grad:linear-gradient(135deg,#2F4BFF,#8B5CF6 55%,#EC4899)}
+@media (prefers-color-scheme:dark){:root:not([data-theme="light"]){--g-bg:rgba(255,255,255,.07);--g-bd:rgba(255,255,255,.16);--g-sh:0 12px 44px rgba(0,0,0,.45);--grad:linear-gradient(135deg,#7C93FF,#B28CFF 55%,#FF8AD8)}}
+:root[data-theme="dark"]{--g-bg:rgba(255,255,255,.07);--g-bd:rgba(255,255,255,.16);--g-sh:0 12px 44px rgba(0,0,0,.45);--grad:linear-gradient(135deg,#7C93FF,#B28CFF 55%,#FF8AD8)}
+.aurora{position:fixed;inset:0;z-index:-1;overflow:hidden;pointer-events:none}
+.aurora i{position:absolute;border-radius:50%;filter:blur(90px);opacity:.55;animation:drift 22s ease-in-out infinite alternate}
+.aurora i:nth-child(1){width:46vw;height:46vw;background:var(--b1);top:-12vw;left:-8vw}
+.aurora i:nth-child(2){width:40vw;height:40vw;background:var(--b2);top:30vh;right:-10vw;animation-delay:-7s}
+.aurora i:nth-child(3){width:36vw;height:36vw;background:var(--b3);bottom:-12vw;left:20vw;animation-delay:-14s}
+@keyframes drift{to{transform:translate(6vw,5vh) scale(1.15)}}
+@media (prefers-reduced-motion:reduce){.aurora i{animation:none}}
+nav{position:sticky;top:calc(10px + env(safe-area-inset-top,0px));z-index:5;width:fit-content;max-width:100%;margin:14px 0 0;padding:10px 20px;border-radius:999px;background:var(--g-bg);border:1px solid var(--g-bd);backdrop-filter:blur(18px) saturate(170%);-webkit-backdrop-filter:blur(18px) saturate(170%);box-shadow:var(--g-sh)}
+h1{background:var(--grad);-webkit-background-clip:text;background-clip:text;color:transparent;padding-bottom:.08em}
+.hero{padding:64px 0 24px}
+.result,section,.btn:not(.primary),.tags span,#theme{background:var(--g-bg);border:1px solid var(--g-bd);backdrop-filter:blur(22px) saturate(170%);-webkit-backdrop-filter:blur(22px) saturate(170%)}
+.result{box-shadow:var(--g-sh);border-radius:24px;padding:30px;box-shadow:var(--g-sh),inset 0 1px 0 rgba(255,255,255,.35)}
+section{border-radius:26px;padding:38px;margin:22px 0;box-shadow:var(--g-sh),inset 0 1px 0 rgba(255,255,255,.35)}
+.btn{border-color:var(--g-bd)}
+.btn.primary{background:var(--grad);border:0;color:#fff;box-shadow:0 8px 24px rgba(139,92,246,.4)}
+.btn:hover{box-shadow:0 10px 28px rgba(139,92,246,.3)}
+.track{background:rgba(127,127,160,.2)}
+.bar.rf{background:var(--grad);box-shadow:0 0 18px rgba(139,92,246,.55)}
+.bar.base{background:rgba(127,140,170,.6)}
+.tags span{color:var(--ink)}
+footer{border:0}
+@media (max-width:640px){section{padding:24px 20px;border-radius:22px}.result{padding:22px 18px}.hero{padding-top:40px}nav{gap:14px;padding:9px 16px}}
+@supports not (backdrop-filter:blur(1px)){.result,section,nav{background:var(--surface)}}
+</style>
+</head>
+<body>
+<div class="aurora" aria-hidden="true"><i></i><i></i><i></i></div>
+<button id="theme" type="button" aria-label="Switch colour theme">Theme</button>
+<div class="wrap">
+  <nav aria-label="Sections">
+    <a href="#experience">Experience</a><a href="#project">Project</a><a href="#skills">Skills</a><a href="#education">Education</a><a href="#contact">Contact</a>
+  </nav>
+
+  <header class="hero">
+    <h1>Mannam Karthik</h1>
+    <p class="lede">Final-year CSE (AI &amp; ML) student who builds ranking models and LLM agents. I’m looking for ML/AI engineer roles starting in 2027.</p>
+    <div class="btns">
+      <a class="btn primary" href="mailto:karthikmannam345@gmail.com">Email me</a>
+      <a class="btn" href="https://karthikmannam.github.io/flyrank-internship-ml" target="_blank" rel="noopener">Read my research paper</a>
+      <a class="btn" href="https://github.com/karthikmannam" target="_blank" rel="noopener">GitHub</a>
+    </div>
+
+    <div class="result" id="result">
+      <p class="cap">From my FlyRank internship: which of 30,000 pages to refresh first, tested on 6 clients the model never saw. Precision@50, higher is better.</p>
+      <div class="row"><span class="l">Hand-written rules</span><div class="track"><div class="bar base" data-w="24"></div></div><b>0.24</b></div>
+      <div class="row"><span class="l">Random forest</span><div class="track"><div class="bar rf" data-w="74"></div></div><b>0.74</b></div>
+    </div>
+  </header>
+
+  <section id="experience">
+    <h2>Experience</h2>
+    <div class="job">
+      <div class="when">Jul – Sep 2026</div>
+      <div>
+        <h3>Machine Learning Intern</h3>
+        <p class="org">FlyRank, remote</p>
+        <ul>
+          <li>Framed content-refresh prioritisation as a ranking problem on 30,000 pseudonymised pages across 32 clients. Compared a hand-written rule baseline with logistic regression, a decision tree and a random forest.</li>
+          <li>Validated on a client-level holdout (6 unseen clients) and a grouped 5-fold check. The random forest reached Precision@50 of 0.74 against 0.24 for the baseline (about 0.60 in grouped CV), and ROC AUC of 0.75 against 0.63.</li>
+          <li>Audited feature leakage (label-derived columns, overlapping time windows, identifiers) and produced a ranked, reason-tagged action playbook with retraining triggers.</li>
+          <li>Published a research paper and reproducible notebooks. <a href="https://karthikmannam.github.io/flyrank-internship-ml" target="_blank" rel="noopener">Read it here</a>.</li>
+        </ul>
+        <div class="tags" style="margin-top:14px"><span>Python</span><span>pandas</span><span>scikit-learn</span><span>DuckDB</span></div>
+      </div>
+    </div>
+  </section>
+
+  <section id="project">
+    <h2>Project</h2>
+    <div class="job">
+      <div class="when">Personal project</div>
+      <div>
+        <h3>AI Job Application Agent</h3>
+        <p class="org">Scores job postings against my profile, then fills the application forms.</p>
+        <div class="tags"><span>Python</span><span>Gemini API</span><span>Pydantic</span><span>Playwright</span><span>SQLite</span><span>GitHub Actions</span></div>
+        <ul>
+          <li>Scores each posting 0–100 against a candidate profile, using evidence-only prompting and schema-validated JSON from Gemini.</li>
+          <li>Pulls about 1,500 postings per run from the Greenhouse public API into typed Pydantic models, de-duplicates them in SQLite, and rotates daily across Ashby, Greenhouse and Lever.</li>
+          <li>Fills forms with headless Playwright: semantic field mapping, resume upload, and LLM-written answers. Low-confidence answers go to manual review, and it runs in dry-run mode by default.</li>
+          <li>Runs daily on GitHub Actions with an encrypted resume, transactional state tracking, and an HTML digest sent by Gmail SMTP. Unit-tested with mocked LLM calls.</li>
+        </ul>
+        <p style="margin:14px 0 0"><a href="https://github.com/karthikmannam" target="_blank" rel="noopener">See the code on GitHub</a></p>
+      </div>
+    </div>
+  </section>
+
+  <section id="skills">
+    <h2>Skills</h2>
+    <dl class="skills" style="margin:0">
+      <dt>Languages</dt><dd>Python, Java, SQL</dd>
+      <dt>ML and data</dt><dd>scikit-learn, pandas, NumPy, Matplotlib, DuckDB, Jupyter, Google Colab</dd>
+      <dt>LLM and automation</dt><dd>Gemini API, Playwright, Pydantic</dd>
+      <dt>Tools</dt><dd>Git, GitHub Actions, SQLite, DBMS</dd>
+      <dt>Core</dt><dd>Data structures and algorithms, machine learning</dd>
+      <dt>Competitive coding</dt><dd>500+ problems solved on CodeChef</dd>
+    </dl>
+  </section>
+
+  <section id="education">
+    <h2>Education</h2>
+    <div class="edu"><div class="when">2023 – 2027</div><div><h3>B.Tech, Computer Science (AI &amp; ML)</h3><p class="when" style="padding:0">Vasireddy Venkatadri Institute of Technology, Nambur. CGPA 8.31</p></div></div>
+    <div class="edu"><div class="when">2021 – 2023</div><div><h3>Intermediate</h3><p class="when" style="padding:0">Sri Chaitanya Junior College, Vijayawada</p></div></div>
+    <div class="edu"><div class="when">2020 – 2021</div><div><h3>Secondary school</h3><p class="when" style="padding:0">Tiny Tots Olympiad School, Narasaraopet</p></div></div>
+    <h3 style="margin:34px 0 14px">Certificates</h3>
+    <ul>
+      <li>FlyRank ML Internship Certificate (Jul – Sep 2026)</li>
+      <li>Introduction to Large Language Models (LLMs), NPTEL</li>
+      <li>Machine Learning Using Python Programming, SWAYAM</li>
+      <li>Deep Learning Fundamentals Lab, WorldQuant University</li>
+      <li>Programming in Java, NPTEL</li>
+    </ul>
+  </section>
+
+  <section id="contact">
+    <h2>Contact</h2>
+    <p class="big"><a href="mailto:karthikmannam345@gmail.com">karthikmannam345@gmail.com</a></p>
+    <p>I’m based in Narasaraopet, Andhra Pradesh. Email is the quickest way to reach me.</p>
+    <div class="btns">
+      <a class="btn" href="https://www.linkedin.com/in/karthik-mannam-94294a315" target="_blank" rel="noopener">LinkedIn</a>
+      <a class="btn" href="https://github.com/karthikmannam" target="_blank" rel="noopener">GitHub</a>
+    </div>
+  </section>
+
+  <footer>© 2026 Mannam Karthik</footer>
+</div>
+<script>
+(function(){
+  var bars=document.querySelectorAll('.bar');
+  function run(){bars.forEach(function(b){b.style.width=b.dataset.w+'%';});}
+  if('IntersectionObserver' in window){
+    var io=new IntersectionObserver(function(e){if(e[0].isIntersecting){run();io.disconnect();}},{threshold:.4});
+    io.observe(document.getElementById('result'));
+  } else run();
+  var root=document.documentElement,btn=document.getElementById('theme');
+  btn.addEventListener('click',function(){
+    var dark=root.getAttribute('data-theme')==='dark'||(!root.getAttribute('data-theme')&&matchMedia('(prefers-color-scheme: dark)').matches);
+    root.setAttribute('data-theme',dark?'light':'dark');
+  });
+})();
+</script>
+</body>
+</html>
